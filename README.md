@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Wasiullah Almas 👋
 
-<!--
-**WasiullahAlmas/wasiullahalmas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Frontend Developer 💻
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm learning Frontend Web Development and working hard to become a professional developer.
+
+### 🚀 About Me
+
+- 🌱 Currently learning HTML, CSS, JavaScript and Bootstrap.
+- 💻 Interested in building responsive websites.
+- 🎯 My goal is to become a professional Frontend Developer.
+- 📚 Learning something new every day.
+
+### 🛠️ My Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- Git & GitHub
+
+### 📂 My Projects
+
+Coming soon! I'm working on improving my skills and building new projects.
+
+### 📫 Connect With Me
+
+- GitHub: [My GitHub Profile](https://github.com/)
+
+---
+
+⭐ Thanks for visiting my profile!
