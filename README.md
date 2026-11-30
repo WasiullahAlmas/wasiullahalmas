@@ -2,9 +2,9 @@
 
 ### Aspiring Frontend Developer 💻
 
-Welcome to my GitHub profile!
 
-I'm learning Frontend Web Development and working hard to become a professional developer.
+👩‍💻 Professional Profile
+Results-driven Frontend Developer specializing in modern React.js applications with a strong focus on creating responsive, accessible, and performant user interfaces. Experienced in building scalable web applications using contemporary JavaScript ecosystems and passionate about clean code architecture and UI/UX best prac.
 
 ### 🚀 About Me
 
@@ -15,13 +15,14 @@ I'm learning Frontend Web Development and working hard to become a professional 
 
 ### 🛠️ My Skills
 
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
-- Tailwind
-- React
-- Git & GitHub
+Frontend Development
+React TypeScript JavaScript HTML5 CSS3
+
+Styling & UI Frameworks
+Tailwind CSS Bootstrap Styled Components SASS
+
+Development Tools
+Git VS Code Vite Webpack ESLint
 
 ### 📂 My Projects
 
