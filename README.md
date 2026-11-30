@@ -8,7 +8,7 @@ I'm learning Frontend Web Development and working hard to become a professional 
 
 ### 🚀 About Me
 
-- 🌱 Currently learning HTML, CSS, JavaScript and Bootstrap.
+- 🌱 Currently working on some big projects.
 - 💻 Interested in building responsive websites.
 - 🎯 My goal is to become a professional Frontend Developer.
 - 📚 Learning something new every day.
@@ -19,6 +19,8 @@ I'm learning Frontend Web Development and working hard to become a professional 
 - CSS3
 - JavaScript
 - Bootstrap
+- Tailwind
+- React
 - Git & GitHub
 
 ### 📂 My Projects
